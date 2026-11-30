@@ -19,11 +19,6 @@ The dashboard evaluates whether changes in global trade reflect a temporary slow
 - Compare historical and forecast trends.
 - Support country-level and regional trade analysis.
 
-## Dashboard
-
-### Power BI Dashboard Preview
-
-![Dashboard Preview](Screenshots/dashboard.png)
 
 ## Key Indicators
 
